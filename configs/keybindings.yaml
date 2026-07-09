@@ -1,0 +1,14 @@
+---
+"workspace:activate_next_tab": ctrl-pagedown
+"terminal:scroll_to_top_of_selected_block": meta-pageup
+"ai_assistant_panel:reset_context": shift-!
+"terminal:ask_ai_assistant": ctrl-meta-a
+"terminal:find": ctrl-meta-f
+"terminal:scroll_to_bottom_of_selected_block": meta-pagedown
+"pane_group:navigate_prev": "ctrl-shift-{"
+"workspace:new_tab": ctrl-shift-T
+"terminal:select_next_block": ctrl-shift-J
+"terminal:clear_blocks": ctrl-meta-x
+"terminal:select_previous_block": ctrl-shift-K
+"pane_group:navigate_next": "ctrl-shift-}"
+"terminal:bookmark_selected_block": ctrl-meta-b

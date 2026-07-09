@@ -1,0 +1,38 @@
+name: 'cyberdream'
+
+############################################################### SEE BELOW
+background_image:
+  # the path is relative to ~/.warp/themes/
+  # the full path to the picture is: ~/.warp/themes/warp.jpg
+  path: cyberdream/cyberdream-light-0.jpg
+  # the opacity value is required and can range from 0-100
+  opacity: 30
+############################################################### SEE ABOVE
+
+
+accent: 
+  left: "#e2ceb9"
+  right: "#dbc3d9"
+background: "#fbeff6"
+foreground: "#000000"
+cursor: "#00c853"
+details: darker
+terminal_colors:
+  normal:
+    black: "#7b8496"
+    red: "#d11500"
+    green: "#008b0c"
+    yellow: "#997b00"
+    blue: "#0057d1"
+    magenta: "#a018ff"
+    cyan: "#008c99"
+    white: "#f40064"
+  bright:
+    black: "#7b8496"
+    red: "#d11500"
+    green: "#008b0c"
+    yellow: "#997b00"
+    blue: "#0057d1"
+    magenta: "#a018ff"
+    cyan: "#008c99"
+    white: "#f40064"
